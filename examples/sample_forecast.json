@@ -1,0 +1,13 @@
+{
+  "weather.home": {
+    "forecast": [
+      { "datetime": "2026-07-26", "condition": "sunny",        "temperature": 29, "templow": 18, "precipitation_probability": 5 },
+      { "datetime": "2026-07-27", "condition": "partlycloudy",  "temperature": 31, "templow": 19, "precipitation_probability": 10 },
+      { "datetime": "2026-07-28", "condition": "cloudy",        "temperature": 27, "templow": 18, "precipitation_probability": 30 },
+      { "datetime": "2026-07-29", "condition": "rainy",         "temperature": 22, "templow": 16, "precipitation_probability": 80 },
+      { "datetime": "2026-07-30", "condition": "rainy",         "temperature": 20, "templow": 15, "precipitation_probability": 90 },
+      { "datetime": "2026-07-31", "condition": "partlycloudy",  "temperature": 24, "templow": 16, "precipitation_probability": 25 },
+      { "datetime": "2026-08-01", "condition": "sunny",         "temperature": 28, "templow": 17, "precipitation_probability": 5 }
+    ]
+  }
+}
